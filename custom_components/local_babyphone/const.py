@@ -3,7 +3,7 @@ from homeassistant.const import Platform
 from .localization import SOUND_LABELS
 
 DOMAIN='local_babyphone'
-VERSION='0.5.2'
+VERSION='0.5.3'
 CONF_PAIRING_KEY='pairing_key'
 CONF_CAMERA_SSID='camera_ssid'
 PLATFORMS=(Platform.CAMERA,Platform.LIGHT,Platform.MEDIA_PLAYER,Platform.SENSOR,Platform.BINARY_SENSOR,Platform.SWITCH,Platform.NUMBER,Platform.SELECT)

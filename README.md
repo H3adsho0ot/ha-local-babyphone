@@ -75,6 +75,7 @@ English and German are included. The card follows the viewer's Home Assistant la
 
 ## Compatibility and connection limits
 
+- From **0.5.3**, Avent local uses the PyAV and NumPy versions supplied by Home Assistant's `stream` integration. This resolves the PyAV version conflict with Core 2026.12.2. Restart Home Assistant after upgrading. Existing pairings and dashboard cards stay in place.
 - Version **0.5.2** was tested with an **SCD923/26** and **Home Assistant 2026.10.2**. Compatibility with other models and firmware versions is unverified.
 - Home Assistant needs LAN access to the baby unit on TCP ports 554, 6000, 8684, 8686 and 8687. Start with a browser on the same network. The card uses WebRTC with local ICE candidates.
 - Optional address discovery broadcasts the baby unit's direct Wi-Fi SSID on UDP port 6100 when a connection is needed. This exposes the SSID to devices on the broadcast network. Automatic recovery after an IP change has yet to be verified on hardware. If discovery fails, configure the current LAN address.
